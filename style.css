@@ -1,0 +1,53 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Roboto Condensed", sans-serif;
+}
+.parent {
+	margin: auto;
+	width: 90%;
+}
+#prag1 {
+	text-align: center;
+}
+
+div.img {
+	text-align: center;
+}
+.img > img {
+	width: 250px;
+	height: 100px;
+	display: inline-block;
+	object-fit: cover;
+	text-align: center;
+}
+p.view {
+	text-align: right;
+}
+
+img.logo {
+	width: 32px;
+	height: 32px;
+}
+
+.logo_header {
+	font-weight: bold;
+	vertical-align: super;
+}
+.container {
+	width: 100%;
+	margin: 20px 0px;
+}
+.info_card {
+	display: inline-block;
+	width: 22%;
+}
+.info_card p {
+	font-size: 10px;
+}
+.last {
+	background-color: #333;
+	color: #ddd;
+	padding: 10px;
+	text-align: center;
+}
